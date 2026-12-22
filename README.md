@@ -90,7 +90,9 @@
 
 
 ### 🎨 Frontend & User Interface Module
+
 -💻 Responsive React-based web application
+
 -⚡ Fast development environment using Vite
 - 🔷 TypeScript-based frontend development
 - 🎨 Modern and user-friendly interface
@@ -158,39 +160,26 @@ ShebaNest includes a variety of home services, such as:
 
 pgAdmin
 
-📁 Project Structure
+### 📁 Project Structure
 
-ShebaNest/
+ ShebaNest/
 │
 ├── client/
-│   ├── public/
-│   │   └── images/
-│   │
 │   ├── src/
-│   │   ├── main.tsx
-│   │   └── style.css
-│   │
-│   ├── index.html
+│   ├── public/
 │   ├── package.json
-│   ├── tsconfig.json
-│   └── vite.config.ts
+│   └── package-lock.json
 │
 ├── server/
 │   ├── prisma/
-│   │   ├── migrations/
-│   │   ├── schema.prisma
-│   │   └── seed.ts
-│   │
 │   ├── src/
-│   │   └── index.ts
-│   │
-│   ├── .env.example
 │   ├── package.json
+│   ├── package-lock.json
 │   └── tsconfig.json
 │
 ├── .gitignore
-├── IMAGE_AND_DESIGN_GUIDE.md
 └── README.md
+
 
 ### ⚙️ Installation & Setup
 
