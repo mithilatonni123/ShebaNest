@@ -91,9 +91,8 @@
 
 ### 🎨 Frontend & User Interface Module
 
--💻 Responsive React-based web application
-
--⚡ Fast development environment using Vite
+- 💻 Responsive React-based web application
+- ⚡ Fast development environment using Vite
 - 🔷 TypeScript-based frontend development
 - 🎨 Modern and user-friendly interface
 - 📱 Responsive layouts for different screen sizes
