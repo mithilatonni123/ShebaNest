@@ -1,0 +1,95 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+// ===============================
+// USER ROLES
+// ===============================
+
+enum Role {
+  CUSTOMER
+  PROVIDER
+  ADMIN
+}
+
+// ===============================
+// BOOKING STATUS
+// ===============================
+
+enum BookingStatus {
+  PENDING
+  ACCEPTED
+  IN_PROGRESS
+  COMPLETED
+  CANCELLED
+}
+
+// ===============================
+// USER MODEL
+// ===============================
+
+model User {
+  id           String   @id @default(cuid())
+  name         String
+  email        String   @unique
+  passwordHash String
+  role         Role     @default(CUSTOMER)
+  createdAt    DateTime @default(now())
+
+  customerBookings Booking[] @relation("CustomerBookings")
+  providerBookings Booking[] @relation("ProviderBookings")
+}
+
+// ===============================
+// SERVICE MODEL
+// ===============================
+
+model Service {
+  id          String   @id @default(cuid())
+  title       String
+  category    String
+  description String
+  imageUrl    String?
+  price       Int
+  duration    String   @default("1-2 hours")
+  active      Boolean  @default(true)
+  createdAt   DateTime @default(now())
+
+  bookings Booking[]
+}
+
+// ===============================
+// BOOKING MODEL
+// ===============================
+
+model Booking {
+  id String @id @default(cuid())
+
+  // Customer relationship
+  customerId String
+  customer   User   @relation("CustomerBookings", fields: [customerId], references: [id])
+
+  // Provider relationship
+  providerId String?
+  provider   User?   @relation("ProviderBookings", fields: [providerId], references: [id])
+
+  // Service relationship
+  serviceId String
+  service   Service @relation(fields: [serviceId], references: [id])
+
+  // Booking details
+  address     String
+  notes       String        @default("")
+  scheduledAt DateTime
+  status      BookingStatus @default(PENDING)
+  quotedPrice Int
+
+  // Timestamps
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+}
