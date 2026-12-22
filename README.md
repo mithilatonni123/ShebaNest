@@ -157,28 +157,33 @@ ShebaNest includes a variety of home services, such as:
 - Role-based authorization
 
 
-pgAdmin
+ ## 📁 Project Structure
 
-### 📁 Project Structure
-
- ShebaNest/
+```text
+ShebaNest/
 │
 ├── client/
-│   ├── src/
 │   ├── public/
+│   ├── src/
 │   ├── package.json
 │   └── package-lock.json
 │
 ├── server/
 │   ├── prisma/
+│   │   ├── migrations/
+│   │   ├── schema.prisma
+│   │   └── seed.ts
+│   │
 │   ├── src/
+│   │   └── index.ts
+│   │
 │   ├── package.json
 │   ├── package-lock.json
 │   └── tsconfig.json
 │
 ├── .gitignore
 └── README.md
-
+```
 
 ### ⚙️ Installation & Setup
 
