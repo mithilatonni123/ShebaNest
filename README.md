@@ -194,7 +194,7 @@ ShebaNest/
 
 
 ---
-## Prerequisites
+Prerequisites
 
 Make sure you have installed:
 - [Node.js](https://nodejs.org/) (Node.js 22 LTS recommended)
@@ -205,7 +205,7 @@ Make sure you have installed:
 
 ---
 
-## 🔐 User Roles
+🔐 User Roles
 
 ShebaNest supports three user roles:
 
