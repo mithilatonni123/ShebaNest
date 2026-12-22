@@ -156,10 +156,10 @@ ShebaNest includes a variety of home services, such as:
 - Role-based authorization
 
 
+pgAdmin
 
-## 📁 Project Structure
+📁 Project Structure
 
-```text
 ShebaNest/
 │
 ├── client/
@@ -192,22 +192,26 @@ ShebaNest/
 ├── IMAGE_AND_DESIGN_GUIDE.md
 └── README.md
 
+### ⚙️ Installation & Setup
 
---------------------------
+Follow these steps to run ShebaNest on your local machine.
 
-
-Prerequisites
+### Prerequisites
 
 Make sure you have installed:
-- [Node.js](https://nodejs.org/) (Node.js 22 LTS recommended)
-- [PostgreSQL](https://www.postgresql.org/)
-- [pgAdmin](https://www.pgadmin.org/)
-- [Git](https://git-scm.com/)
-- [Visual Studio Code](https://code.visualstudio.com/)
 
----
+-Node.js (Node.js 22 LTS recommended)
 
-🔐 User Roles
+-PostgreSQL
+
+-pgAdmin
+
+-Git
+
+-Visual Studio Code
+
+
+## 🔐 User Roles
 
 ShebaNest supports three user roles:
 
@@ -217,7 +221,19 @@ ShebaNest supports three user roles:
 | Provider | Accept requests and update job progress                         |
 | Admin    | Manage services, monitor bookings, and view platform statistics |
 
-For local development and testing, provider and administrator roles can be assigned manually through Prisma Studio.
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
