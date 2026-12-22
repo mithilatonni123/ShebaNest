@@ -193,7 +193,9 @@ ShebaNest/
 └── README.md
 
 
----
+--------------------------
+
+
 Prerequisites
 
 Make sure you have installed:
@@ -217,8 +219,6 @@ ShebaNest supports three user roles:
 
 For local development and testing, provider and administrator roles can be assigned manually through Prisma Studio.
 
-
----
 
 
 
